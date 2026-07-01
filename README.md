@@ -1,4 +1,3 @@
-Here's a **professional, GitHub-ready README** for your **Netflix Data Analysis & Visualization** project. It's concise, recruiter-friendly, and follows the structure commonly seen in high-quality data analytics repositories.
 
 # 🎬 Netflix Data Analysis & Visualization
 
@@ -186,4 +185,3 @@ Add screenshots of your visualizations here.
 
 Feedback and contributions are always welcome.
 
-This README is **GitHub portfolio-ready**, includes relevant **ATS-friendly keywords**, and follows the structure used in professional data analytics repositories.
